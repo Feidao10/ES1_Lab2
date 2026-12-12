@@ -82,3 +82,29 @@
   * **O que fiz:** Iniciei em par com a Margareth a tarefa `[Deploy] Hospedar a Caderneta Digital online e actualizar o README.md` (em **In progress**) e acompanhei a revisão da tarefa `[UI/UX]`.
   * **O que vou fazer:** Configurar a base de dados PostgreSQL no Neon com `database/schema.sql` e `database/seed.sql`, validar a ligação SSL/variáveis de ambiente no servidor online e rever o PR `fix/eliminar-conflitos`.
   * **Impedimentos:** Dependência do *merge* da branch `fix/eliminar-conflitos` na `main` para publicar a versão estável.
+
+
+    ### 12/12/2026 (Semana 10 — Dia 3)
+
+> **Foco do dia:** Configuração e validação da hospedagem online da Caderneta Digital (`[Deploy]`, em **In progress**) e preparação do fecho da Sprint 5 para amanhã (13/12).
+
+* **Elidio Arsénio:**
+  * **O que fiz:** Concluí a eliminação dos conflitos de *merge* na `main` (deixando o *backend* e o *frontend* a compilar sem erros) para desbloquear a publicação online e apoiei a equipa no alinhamento dos passos da hospedagem.
+  * **O que vou fazer:** Acompanhar a publicação online com a Margareth e o Azael, validar o funcionamento dos módulos no ambiente publicado e preparar os registos de fecho da Sprint 5 e do relatório final.
+  * **Impedimentos:** Nenhum.
+
+* **Margareth De Carvalho:**
+  * **O que fiz:** Avancei em par com o Azael na tarefa `[Deploy] Hospedar a Caderneta Digital online e actualizar o README.md`, tratando da configuração do servidor de produção e da publicação da aplicação.
+  * **O que vou fazer:** Concluir a publicação online, testar a autenticação e a persistência dos dados com os três perfis fictícios (`ADMIN`, `COORDENADOR`, `DIRECCAO`) em computador e telemóvel, registar o URL público no `README.md` e abrir o *Pull Request* para revisão.
+  * **Impedimentos:** Em curso ajustes finais de configuração do ambiente de produção (variáveis de ambiente e sessão em HTTPS).
+
+* **Azael Emídio:**
+  * **O que fiz:** Trabalhei em par com a Margareth na tarefa `[Deploy]`, tratando da criação e povoamento da base de dados online com a estrutura e os dados fictícios do projecto, bem como da ligação segura entre a API e a base de dados.
+  * **O que vou fazer:** Confirmar o estado operacional do servidor online (`/api/health`), validar a persistência dos registos após actualização da página e concluir a actualização do `README.md` via *Pull Request*.
+  * **Impedimentos:** A validar a ligação final entre a aplicação publicada e a base de dados remota.
+
+* **Feidao Décimo:**
+  * **O que fiz:** Acompanhei o progresso da hospedagem online, revistei a coerência entre `docs/requisitos.md` e o sistema final e mantive o acompanhamento dos cartões de UX/UI em **In review**.
+  * **O que vou fazer:** Rever e aprovar os *Pull Requests* pendentes (incluindo o de `[Deploy]` e `README.md`), fechar os cartões em **In review** no quadro `caderneta` e validar a demonstração para a Revisão da Sprint de amanhã.
+  * **Impedimentos:** Ne
+  * nhum.
