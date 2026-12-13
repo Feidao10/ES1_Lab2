@@ -33,8 +33,12 @@ async function start(): Promise<void> {
   process.on('SIGTERM', shutdown);
 }
 
-start().catch(async (error: unknown) => {
-  console.error('Falha inesperada ao iniciar a API:', error instanceof Error ? error.message : error);
-  await databasePool.end();
-  process.exitCode = 1;
-});
+if (!process.env.VERCEL) {
+  start().catch(async (error: unknown) => {
+    console.error('Falha inesperada ao iniciar a API:', error instanceof Error ? error.message : error);
+    await databasePool.end();
+    process.exitCode = 1;
+  });
+}
+
+export default app;
